@@ -7,3 +7,5 @@ https://github.com/OpenSAGE/OpenSAGE.BlenderPlugin/releases
 To install, open Blender's **User Preferences panel**, click the **Add-ons tab**, click the Install Add-on from File... button, select io_mesh_w3d-X.X.zip, and click Install.
 
 To activate, open Blender's User Preferences panel, click the Add-ons tab, find "Import-Export: Westwood 3d (.w3d)", and enable its checkbox.
+
+![The Add-On preferences](https://i.imgur.com/y8hzDGd.png)
