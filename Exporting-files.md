@@ -23,9 +23,9 @@ Exports all meshes and bounding boxes and the animation data of the scene
 ## Animation 
 Exports the animation data of the scene
 ### Options
-   * 'Compression': 
-      * 'Uncompressed': Each frame of the animation data is exported
-      * 'TimeCoded': Only the required keyframes of the animation are exported (results in smaller file size)
+   * **Compression**: 
+      * **Uncompressed**: Each frame of the animation data is exported
+      * **TimeCoded**: Only the required keyframes of the animation are exported (results in smaller file size)
 
 ## Hierarchy
 Exports only the hierarchy/skeleton data of the scene
