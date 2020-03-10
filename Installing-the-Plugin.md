@@ -4,6 +4,8 @@ https://www.blender.org/download/
 Next you need to download the latest plugin version from the **releases page**:
 https://github.com/OpenSAGE/OpenSAGE.BlenderPlugin/releases
 
+**NOTE:** Do **NOT** use the 'Clone or Download' option since this downloaded .zip file will not install properly in blender due to an invalid folder structure and naming!
+
 To install, open Blender's **User Preferences panel**, click the **Add-ons tab**, click the Install Add-on from File... button, select io_mesh_w3d-X.X.zip, and click Install.
 
 To activate, open Blender's User Preferences panel, click the Add-ons tab, find "Import-Export: Westwood 3d (.w3d)", and enable its checkbox.
