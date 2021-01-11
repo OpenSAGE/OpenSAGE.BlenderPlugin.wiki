@@ -1,5 +1,7 @@
 The plugin also supports the export of geometry data to XML and INI format.
 
+![example geometry entries in a ini file](https://i.imgur.com/XgcaUDo.png)
+
 In order to make use of that feature create an empty for every ContactPoint in the scene.
 Then create a mesh for each geometry object and set its type to 'GEOMETRY' and the specific shape like shown below:
 
