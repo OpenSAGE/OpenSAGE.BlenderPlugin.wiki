@@ -10,4 +10,6 @@ To install, open Blender's **User Preferences panel**, click the **Add-ons tab**
 
 To activate, open Blender's User Preferences panel, click the Add-ons tab, find "Import-Export: Westwood 3d (.w3d)", and enable its checkbox.
 
+**NOTE:** If you update from a previous version make sure to restart blender!
+
 ![The Add-On preferences](https://i.imgur.com/y8hzDGd.png)
