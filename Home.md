@@ -17,4 +17,6 @@ visual appearance of the object in blender.
 
 * Animation visibility channels are represented by decimal values in w3d and thus can range from 0.0 to 1.0. In blender visibility is a true or false value and thus can not be used. That is why a custom property was introduced for that, but again that has no visual effect on the scene.
 
+* We don't export the PivotFixups chunk. This is due to the fact, that this data is not used from within the game. There's no known difference when skipping it.
+
 Note: there is a lot more and this list is subject to change.
